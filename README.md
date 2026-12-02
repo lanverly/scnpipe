@@ -1,17 +1,9 @@
-# SCN 2025
+# SCN
 
-> Data: 12/11/2025
+> Data: 02/12/2026
 > Local: UNCISAL
 
 ## Challenge DevOps
-
-Os materiais estão disponíveis via classroom.
-
-### Google classroom
-
-- Sala no classroom: [LINK](https://classroom.google.com/c/NzI5MTg1MzA3NzYw?cjd=mwuwv2h) <br/>
-- Código da tuma: mwuwv2h
-
 ### Cronograma
 
 |Hora|Atividade|
